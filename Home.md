@@ -1,8 +1,8 @@
 # Introduction
-![](https://drive.google.com/file/d/0Bz7f34GpL1nqSVJtcTNTaHpNVjQ/view?usp=sharing)
-This article explains a Modbus TCP common driver class. This class implements a Modbus TCP master driver.
+![Picture](https://drive.google.com/file/d/0Bz7f34GpL1nqSVJtcTNTaHpNVjQ/view?usp=sharing)
+This class implements a Modbus TCP master driver for Windows in C#.
 
-## It supports the following commands:
+## It supports the following function codes:
 
 * Read coils
 * Read discrete inputs
@@ -17,6 +17,7 @@ Background
 I will not explain how the Modbus protocol works in detail because there is plenty of information available online.
 
 [Modbus IDA home page](http://www.modbus.org/)
+
 [Modbus IDA PDF documentation](http://www.modbus.org/docs/Modbus_Messaging_Implementation_Guide_V1_0a.pdf)
 
 ## Using the code
