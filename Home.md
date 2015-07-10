@@ -1,6 +1,7 @@
 # Introduction
-![Picture](https://drive.google.com/file/d/0Bz7f34GpL1nqSVJtcTNTaHpNVjQ/view?usp=sharing)
 This class implements a Modbus TCP master driver for Windows in C#.
+
+![Picture](https://github.com/stephanstricker/modbusTCP/blob/master/2.png)
 
 ## It supports the following function codes:
 
